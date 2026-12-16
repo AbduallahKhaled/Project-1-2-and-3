@@ -1,0 +1,15 @@
+id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result,notes
+1,2026-12-14,2026-12-15,ETEL,range,close 134-138,flat drift after recent range,med,close 136.9,hit,range 4 EGP wide on a low-volatility day; weak evidence
+2,2026-12-15,2026-12-16,OBRI,top_gainer,in top 10 gainers,same-day bullish disclosure,med,not in top 10 at 10:38,provisional_miss,graded on 10:38 snapshot; regrade at close
+3,2026-12-15,2026-12-16,EFIH,top_gainer,in top 10 gainers,same-day bullish disclosure,med,not in top 10 at 10:38,provisional_miss,graded on 10:38 snapshot; regrade at close
+4,2026-12-15,2026-12-16,CRST,top_gainer,in top 10 gainers,high volatility after +11% day,low,not in top 10 at 10:38,provisional_miss,graded on 10:38 snapshot; regrade at close
+5,2026-12-15,2026-12-16,FNAR,top_gainer,in top 10 gainers,repeat mover,low,#6 at +3.69% at 10:38,provisional_hit,graded on 10:38 snapshot; regrade at close
+6,2026-12-15,2026-12-16,GTWL,top_gainer,in top 10 gainers,watchlist,low,not in top 10 at 10:38,provisional_miss,graded on 10:38 snapshot; regrade at close
+7,2026-12-15,2026-12-16,CCAP,top_gainer,in top 10 gainers,watchlist,low,not in top 10 at 10:38,provisional_miss,graded on 10:38 snapshot; regrade at close
+8,2026-12-16,2026-12-17,SWDY,top_gainer,in top 10 gainers,bounce after 5-day slide,med,,pending,
+9,2026-12-16,2026-12-17,INFI,top_gainer,in top 10 gainers,bounce after multi-day drop,med,,pending,
+10,2026-12-16,2026-12-17,WCDF,top_gainer,in top 10 gainers,bounce after multi-day drop,med,,pending,
+11,2026-12-16,2026-12-17,CEFM,top_gainer,in top 10 gainers,oversold bounce,med,,pending,
+12,2026-12-16,2026-12-17,RKAZ,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
+13,2026-12-16,2026-12-17,FNAR,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
+14,2026-12-16,2026-12-17,SNFC,top_gainer,in top 10 gainers,new 30-day high,low,,pending,
