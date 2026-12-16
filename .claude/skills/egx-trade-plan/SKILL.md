@@ -27,11 +27,11 @@ Each rule below comes from a real mistake. On 2026-12-16 limit buys were placed 
 ## After the buy
 
 7. Use `list_order_proposals` to see the state. `placed` means approved and sent to the exchange. It does not mean filled.
-8. Call `get_holdings`. The order is filled only when the quantity is above the pre-trade baseline. Never say "bought" or "filled" before this check passes.
-9. Right after the fill, propose sell orders for the new shares only. Quantity = new quantity minus baseline. Use the wallet in `available_by_settlement` that holds the shares:
-   - Stop-loss: `stop` sell at the egx-levels stop.
-   - Take-profit: `take_profit_limit` sell at the egx-levels target.
-   - If Telda refuses the second sell because the shares are already reserved, keep the stop. Protection comes first. Then set `create_price_alert` at the target.
+8. Check the fill with `list_orders` (states filled, expired, cancelled, rejected; from_date = order day). Only `state: filled` and `filled_quantity` prove a fill. Do not infer a fill, or the lack of one, from `get_holdings`. Orders can fill seconds after approval, before any "baseline" holdings snapshot. Never say "bought", "filled" or "not filled" before `list_orders` confirms it.
+9. Right after the fill, propose sell orders for the filled quantity only. Use the wallet in `available_by_settlement` that holds the new shares (same-day buys often sit in `t0`):
+   - Stop-loss: `stop` sell at the egx-levels stop, with the stock's latest close as `--price`.
+   - Target: `create_price_alert` at the egx-levels target. Do not also propose a sell order on the same shares. If the user approves a take-profit sell first, the stop can be refused and the shares are left unprotected.
+   - `t0` and `t1` sells accept only `1_day` or `immediate` expiry. Tell the user the stop must be proposed again each session until the shares move to `t2`.
 10. Never touch shares the user held before the trade unless they ask.
 
 ## Never
