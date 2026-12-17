@@ -32,6 +32,7 @@ Each rule below comes from a real mistake. On 2026-12-16 limit buys were placed 
    - Stop-loss: `stop` sell at the egx-levels stop, with the stock's latest close as `--price`.
    - Target: `create_price_alert` at the egx-levels target. Do not also propose a sell order on the same shares. If the user approves a take-profit sell first, the stop can be refused and the shares are left unprotected.
    - `t0` and `t1` sells accept only `1_day` or `immediate` expiry. Tell the user the stop must be proposed again each session until the shares move to `t2`.
+   - Shares roll t0 → t1 → t2, one wallet per session. A stop proposed after the close from t0 is refused next day ("insufficient shares"). Propose each day's stop after that session opens, and only after reading the wallet fresh from `get_holdings`. Once the shares are in t2, use `good_till_cancel`.
 10. Never touch shares the user held before the trade unless they ask.
 
 ## Never
