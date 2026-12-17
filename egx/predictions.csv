@@ -13,3 +13,5 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 12,2026-12-16,2026-12-17,RKAZ,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
 13,2026-12-16,2026-12-17,FNAR,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
 14,2026-12-16,2026-12-17,SNFC,top_gainer,in top 10 gainers,new 30-day high,low,,pending,
+15,2026-12-17,2026-12-23,MPCO+AIFI+ZEOT+AJWA+RUBX,basket,avg 5-session return beats compliant-list median,relative strength in falling market,low,,pending,closes 16 Dec: MPCO 2.2 AIFI 2.7 ZEOT 12.9 AJWA 305 RUBX 8.62
+16,2026-12-17,2026-12-23,AMOC+POUL+LUTS+ENGC+ATLC,basket,avg 5-session return below compliant-list median,falling knife: at 1m low no bounce,low,,pending,closes 16 Dec: AMOC 10.51 POUL 6.04 LUTS 0.524 ENGC 32.84 ATLC 4.79
