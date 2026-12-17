@@ -6,12 +6,16 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 5,2026-12-15,2026-12-16,FNAR,top_gainer,in top 10 gainers,repeat mover,low,close: #16 at +1.73%,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
 6,2026-12-15,2026-12-16,GTWL,top_gainer,in top 10 gainers,watchlist,low,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
 7,2026-12-15,2026-12-16,CCAP,top_gainer,in top 10 gainers,watchlist,low,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
-8,2026-12-16,2026-12-17,SWDY,top_gainer,in top 10 gainers,bounce after 5-day slide,med,,pending,
-9,2026-12-16,2026-12-17,INFI,top_gainer,in top 10 gainers,bounce after multi-day drop,med,,pending,
-10,2026-12-16,2026-12-17,WCDF,top_gainer,in top 10 gainers,bounce after multi-day drop,med,,pending,
-11,2026-12-16,2026-12-17,CEFM,top_gainer,in top 10 gainers,oversold bounce,med,,pending,
-12,2026-12-16,2026-12-17,RKAZ,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
-13,2026-12-16,2026-12-17,FNAR,top_gainer,in top 10 gainers,near cap; may stall,low,,pending,
-14,2026-12-16,2026-12-17,SNFC,top_gainer,in top 10 gainers,new 30-day high,low,,pending,
+8,2026-12-16,2026-12-17,SWDY,top_gainer,in top 10 gainers,bounce after 5-day slide,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+9,2026-12-16,2026-12-17,INFI,top_gainer,in top 10 gainers,bounce after multi-day drop,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+10,2026-12-16,2026-12-17,WCDF,top_gainer,in top 10 gainers,bounce after multi-day drop,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+11,2026-12-16,2026-12-17,CEFM,top_gainer,in top 10 gainers,oversold bounce,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+12,2026-12-16,2026-12-17,RKAZ,top_gainer,in top 10 gainers,near cap; may stall,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+13,2026-12-16,2026-12-17,FNAR,top_gainer,in top 10 gainers,near cap; may stall,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+14,2026-12-16,2026-12-17,SNFC,top_gainer,in top 10 gainers,new 30-day high,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
 15,2026-12-17,2026-12-23,MPCO+AIFI+ZEOT+AJWA+RUBX,basket,avg 5-session return beats compliant-list median,relative strength in falling market,low,,pending,closes 16 Dec: MPCO 2.2 AIFI 2.7 ZEOT 12.9 AJWA 305 RUBX 8.62
 16,2026-12-17,2026-12-23,AMOC+POUL+LUTS+ENGC+ATLC,basket,avg 5-session return below compliant-list median,falling knife: at 1m low no bounce,low,,pending,closes 16 Dec: AMOC 10.51 POUL 6.04 LUTS 0.524 ENGC 32.84 ATLC 4.79
+17,2026-12-17,2026-12-31,MTIE,setup,READY: buy ~6.30 hits target 6.82 before stop 6.14,scan READY rr 3.0,low,,pending,close 17 Dec 6.35; entry assumed at next open if inside 6.26-6.37
+18,2026-12-17,2026-12-31,RACC,setup,READY: buy ~7.65 hits target 8.12 before stop 7.46,scan READY rr 2.1,low,,pending,close 17 Dec 7.68
+19,2026-12-17,2026-12-31,AMII,setup,BREAKOUT: if close >8.29 then target 9.40 before stop 7.88,scan BREAKOUT rr 1.8,low,,pending,conditional on trigger; ungradable if never triggers
+20,2026-12-17,2026-12-31,AIFI,setup,PULLBACK: if fills 2.60-2.65 then target 2.84 before stop 2.55,scan PULLBACK rr 3.2,low,,pending,conditional on fill
