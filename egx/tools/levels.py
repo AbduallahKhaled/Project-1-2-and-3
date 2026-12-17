@@ -37,6 +37,34 @@ def dedupe(levels, tol=0.005):
     return out
 
 
+def breakout_watch(closes, k, price, avg_move, resistances, upper):
+    """A SKIP right under a ceiling can still be a buy after the ceiling breaks.
+
+    Needs higher lows (the last swing low above the one before) and a ceiling
+    within two avg moves. The trigger is a close above that ceiling. The stop goes
+    under the latest swing low, and the target is the next ceiling, or the window high.
+    """
+    lows_seq = swings(closes, k, min)
+    if len(lows_seq) < 2 or lows_seq[-1] <= lows_seq[-2] or not resistances:
+        return
+    r1 = resistances[0]
+    if (r1 - price) / price > 2 * avg_move:
+        return
+    nxt = [r for r in resistances if r > r1 * (1 + avg_move)]
+    target = nxt[0] if nxt else max(closes)
+    if upper is not None:
+        target = min(target, upper)
+    stop = lows_seq[-1] * (1 - avg_move / 2)
+    entry = r1 * (1 + avg_move / 2)
+    if target <= entry:
+        print("BREAKOUT WATCH   higher lows under %.4g, but no room above it in this window: fetch longer history" % r1)
+        return
+    rr = (target - entry) / (entry - stop) if entry > stop else 0.0
+    print("BREAKOUT WATCH   higher lows %.4g -> %.4g, ceiling %.4g just above" % (lows_seq[-2], lows_seq[-1], r1))
+    print("                 trigger: close above %.4g; buy near %.4g, stop %.4g, target %.4g, rr %.2f"
+          % (r1, entry, stop, target, rr))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("history")
@@ -106,6 +134,7 @@ def main():
         print("EXTENDED         price is more than one avg move above the entry zone: do not chase")
     if rr < 2:
         print("VERDICT          SKIP: risk/reward under 2")
+        breakout_watch(closes, args.k, price, avg_move, resistances, args.upper)
     elif extended:
         print("VERDICT          WAIT: setup valid, buy only inside the entry zone")
     else:
