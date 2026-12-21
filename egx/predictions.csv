@@ -21,3 +21,5 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 20,2026-12-17,2026-12-31,AIFI,setup,PULLBACK: if fills 2.60-2.65 then target 2.84 before stop 2.55,scan PULLBACK rr 3.2,low,,pending,conditional on fill
 21,2026-12-20,2027-01-03,CLHO,setup,READY: buy ~12.25 hits target 14.75 before stop 11.99,scan READY rr 9.3 (1m -11.7%),low,,pending,close 20 Dec 12.2
 22,2026-12-20,2027-01-03,KABO,setup,READY: buy ~7.10 hits target 7.75 before stop 6.85,scan READY rr 2.5,low,,pending,close 20 Dec 7.26 (+5.2% top gainer); entry only if dips into 7.02-7.19
+23,2026-12-21,2027-01-04,SPIN,setup,READY: buy ~14.15 hits target 15.51 before stop 13.73,scan READY rr 3.2,low,,pending,close 21 Dec 14.18
+24,2026-12-21,2027-01-04,AMOC,setup,PULLBACK: if fills 10.50-10.67 then target 11.98 before stop 10.33,scan PULLBACK rr 5.5,low,,pending,close 21 Dec 10.87; conditional on fill
