@@ -1,0 +1,30 @@
+id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result,notes
+1,2026-12-14,2026-12-15,ETEL,range,close 134-138,flat drift after recent range,med,close 136.9,hit,range 4 EGP wide on a low-volatility day; weak evidence
+2,2026-12-15,2026-12-16,OBRI,top_gainer,in top 10 gainers,same-day bullish disclosure,med,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+3,2026-12-15,2026-12-16,EFIH,top_gainer,in top 10 gainers,same-day bullish disclosure,med,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+4,2026-12-15,2026-12-16,CRST,top_gainer,in top 10 gainers,high volatility after +11% day,low,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+5,2026-12-15,2026-12-16,FNAR,top_gainer,in top 10 gainers,repeat mover,low,close: #16 at +1.73%,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+6,2026-12-15,2026-12-16,GTWL,top_gainer,in top 10 gainers,watchlist,low,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+7,2026-12-15,2026-12-16,CCAP,top_gainer,in top 10 gainers,watchlist,low,close: not in top 16,miss,graded at close; top 10 was CPCI ARAB OCPH INFI RUBX TWSA EASB SNFC CICH CPME
+8,2026-12-16,2026-12-17,SWDY,top_gainer,in top 10 gainers,bounce after 5-day slide,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+9,2026-12-16,2026-12-17,INFI,top_gainer,in top 10 gainers,bounce after multi-day drop,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+10,2026-12-16,2026-12-17,WCDF,top_gainer,in top 10 gainers,bounce after multi-day drop,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+11,2026-12-16,2026-12-17,CEFM,top_gainer,in top 10 gainers,oversold bounce,med,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+12,2026-12-16,2026-12-17,RKAZ,top_gainer,in top 10 gainers,near cap; may stall,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+13,2026-12-16,2026-12-17,FNAR,top_gainer,in top 10 gainers,near cap; may stall,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+14,2026-12-16,2026-12-17,SNFC,top_gainer,in top 10 gainers,new 30-day high,low,close: not in top 16,miss,graded at close; top 10 was TWSA PRMH FWRY GIHD ADIB ELWA ETEL HBCO ELEC EFID
+15,2026-12-17,2026-12-23,MPCO+AIFI+ZEOT+AJWA+RUBX,basket,avg 5-session return beats compliant-list median,relative strength in falling market,low,,pending,closes 16 Dec: MPCO 2.2 AIFI 2.7 ZEOT 12.9 AJWA 305 RUBX 8.62
+16,2026-12-17,2026-12-23,AMOC+POUL+LUTS+ENGC+ATLC,basket,avg 5-session return below compliant-list median,falling knife: at 1m low no bounce,low,,pending,closes 16 Dec: AMOC 10.51 POUL 6.04 LUTS 0.524 ENGC 32.84 ATLC 4.79
+17,2026-12-17,2026-12-31,MTIE,setup,READY: buy ~6.30 hits target 6.82 before stop 6.14,scan READY rr 3.0,low,,pending,close 17 Dec 6.35; entry assumed at next open if inside 6.26-6.37
+18,2026-12-17,2026-12-31,RACC,setup,READY: buy ~7.65 hits target 8.12 before stop 7.46,scan READY rr 2.1,low,,pending,close 17 Dec 7.68
+19,2026-12-17,2026-12-31,AMII,setup,BREAKOUT: if close >8.29 then target 9.40 before stop 7.88,scan BREAKOUT rr 1.8,low,,pending,TRIGGERED 20 Dec close 8.81 (+7.2%); track from 8.81
+20,2026-12-17,2026-12-31,AIFI,setup,PULLBACK: if fills 2.60-2.65 then target 2.84 before stop 2.55,scan PULLBACK rr 3.2,low,,pending,conditional on fill
+21,2026-12-20,2027-01-03,CLHO,setup,READY: buy ~12.25 hits target 14.75 before stop 11.99,scan READY rr 9.3 (1m -11.7%),low,,pending,close 20 Dec 12.2
+22,2026-12-20,2027-01-03,KABO,setup,READY: buy ~7.10 hits target 7.75 before stop 6.85,scan READY rr 2.5,low,,pending,close 20 Dec 7.26 (+5.2% top gainer); entry only if dips into 7.02-7.19
+23,2026-12-21,2027-01-04,SPIN,setup,READY: buy ~14.15 hits target 15.51 before stop 13.73,scan READY rr 3.2,low,,pending,close 21 Dec 14.18
+24,2026-12-21,2027-01-04,AMOC,setup,PULLBACK: if fills 10.50-10.67 then target 11.98 before stop 10.33,scan PULLBACK rr 5.5,low,,pending,close 21 Dec 10.87; conditional on fill
+25,2026-12-22,2027-01-05,MILS,setup,READY: buy ~125.5 hits target 133.8 before stop 121.1,scan READY rr 2.2 + 5 EGP dividend catalyst,low,,pending,close 22 Dec 127.7; entry only if dips into 123.7-126.4
+26,2026-12-22,2027-01-05,ISPH,setup,PULLBACK: if fills 9.10-9.25 then target 10.17 before stop 8.95,scan PULLBACK rr 4.3,low,,pending,close 22 Dec 9.49; conditional on fill
+27,2026-12-23,2027-01-06,ENGC,setup,PULLBACK: if fills 32.84-33.45 then target 36.93 before stop 32.23,full scan PULLBACK rr 4.1,low,,pending,close 22 Dec 35.3; conditional on fill
+28,2026-12-23,2027-01-06,AMES,setup,BREAKOUT: if close >33.19 then target 40.5 before stop 31.57,full scan BREAKOUT rr 3.0 (1m -35%),low,,pending,close 22 Dec 32.5; conditional on trigger
+29,2026-12-23,2027-01-06,TALM,setup,PULLBACK: if fills 18.93-19.11 then target 20.01 before stop 18.75,full scan PULLBACK rr 3.6,low,,pending,close 22 Dec 19.51; conditional on fill
