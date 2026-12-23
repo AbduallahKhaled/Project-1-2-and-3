@@ -25,3 +25,6 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 24,2026-12-21,2027-01-04,AMOC,setup,PULLBACK: if fills 10.50-10.67 then target 11.98 before stop 10.33,scan PULLBACK rr 5.5,low,,pending,close 21 Dec 10.87; conditional on fill
 25,2026-12-22,2027-01-05,MILS,setup,READY: buy ~125.5 hits target 133.8 before stop 121.1,scan READY rr 2.2 + 5 EGP dividend catalyst,low,,pending,close 22 Dec 127.7; entry only if dips into 123.7-126.4
 26,2026-12-22,2027-01-05,ISPH,setup,PULLBACK: if fills 9.10-9.25 then target 10.17 before stop 8.95,scan PULLBACK rr 4.3,low,,pending,close 22 Dec 9.49; conditional on fill
+27,2026-12-23,2027-01-06,ENGC,setup,PULLBACK: if fills 32.84-33.45 then target 36.93 before stop 32.23,full scan PULLBACK rr 4.1,low,,pending,close 22 Dec 35.3; conditional on fill
+28,2026-12-23,2027-01-06,AMES,setup,BREAKOUT: if close >33.19 then target 40.5 before stop 31.57,full scan BREAKOUT rr 3.0 (1m -35%),low,,pending,close 22 Dec 32.5; conditional on trigger
+29,2026-12-23,2027-01-06,TALM,setup,PULLBACK: if fills 18.93-19.11 then target 20.01 before stop 18.75,full scan PULLBACK rr 3.6,low,,pending,close 22 Dec 19.51; conditional on fill
