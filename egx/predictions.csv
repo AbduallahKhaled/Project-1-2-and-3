@@ -31,3 +31,5 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 30,2026-12-23,2027-01-06,ETRS,setup,PULLBACK: if fills 10.95-11.09 then target 11.61 before stop 10.81,daily scan PULLBACK rr 2.9,low,,pending,close 23 Dec 11.48; conditional on fill
 31,2026-12-24,2027-01-07,ISPH,setup,READY: buy ~9.45 hits target 10.17 before stop 9.25,daily scan READY rr 3.1,low,,pending,close 24 Dec 9.49
 32,2026-12-24,2027-01-07,EGAL,setup,BREAKOUT: if close >279 then target 301.7 before stop 273.6,daily scan BREAKOUT rr 3.1 (held),low,,pending,close 24 Dec 276.39; conditional on trigger
+33,2026-12-24,2027-01-07,POUL,setup,READY: buy ~6.15 hits target 7.14 before stop 5.98,weekly scan READY rr 5.7,low,,pending,close 24 Dec 6.30; entry only if dips into 6.10-6.22
+34,2026-12-24,2027-01-07,MCQE,setup,BREAKOUT: if close >165.5 then target 180.7 before stop 163.3,weekly scan BREAKOUT rr 4.1,low,,pending,close 24 Dec 164.87; conditional on trigger
