@@ -16,7 +16,7 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 15,2026-12-17,2026-12-23,MPCO+AIFI+ZEOT+AJWA+RUBX,basket,avg 5-session return beats compliant-list median,relative strength in falling market,low,basket -2.49% vs median +0.93% (n=75; 16->23 Dec),miss,closes 16 Dec: MPCO 2.2 AIFI 2.7 ZEOT 12.9 AJWA 305 RUBX 8.62; 23 Dec: MPCO 2.17 AIFI 2.74 ZEOT 13.45 AJWA 305 RUBX 7.17 (RUBX -16.8% rights dilution sank it)
 16,2026-12-17,2026-12-23,AMOC+POUL+LUTS+ENGC+ATLC,basket,avg 5-session return below compliant-list median,falling knife: at 1m low no bounce,low,basket +2.92% vs median +0.93% (n=75; 16->23 Dec),miss,closes 16 Dec: AMOC 10.51 POUL 6.04 LUTS 0.524 ENGC 32.84 ATLC 4.79; 23 Dec: AMOC 11.09 POUL 6.25 LUTS 0.505 ENGC 34.64 ATLC 4.97 (falling knives bounced)
 17,2026-12-17,2026-12-31,MTIE,setup,READY: buy ~6.30 hits target 6.82 before stop 6.14,scan READY rr 3.0,low,,pending,close 17 Dec 6.35; entry assumed at next open if inside 6.26-6.37
-18,2026-12-17,2026-12-31,RACC,setup,READY: buy ~7.65 hits target 8.12 before stop 7.46,scan READY rr 2.1,low,,pending,close 17 Dec 7.68
+18,2026-12-17,2026-12-31,RACC,setup,READY: buy ~7.65 hits target 8.12 before stop 7.46,scan READY rr 2.1,low,close 24 Dec 8.19 >= 8.12; lowest close since call 7.84 > stop 7.46,hit,close 17 Dec 7.68; graded 24 Dec on closes only (entry assumed ~17 Dec close 7.68)
 19,2026-12-17,2026-12-31,AMII,setup,BREAKOUT: if close >8.29 then target 9.40 before stop 7.88,scan BREAKOUT rr 1.8,low,,pending,TRIGGERED 20 Dec close 8.81 (+7.2%); track from 8.81
 20,2026-12-17,2026-12-31,AIFI,setup,PULLBACK: if fills 2.60-2.65 then target 2.84 before stop 2.55,scan PULLBACK rr 3.2,low,,pending,conditional on fill
 21,2026-12-20,2027-01-03,CLHO,setup,READY: buy ~12.25 hits target 14.75 before stop 11.99,scan READY rr 9.3 (1m -11.7%),low,,pending,close 20 Dec 12.2
@@ -29,3 +29,5 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 28,2026-12-23,2027-01-06,AMES,setup,BREAKOUT: if close >33.19 then target 40.5 before stop 31.57,full scan BREAKOUT rr 3.0 (1m -35%),low,,pending,close 22 Dec 32.5; conditional on trigger
 29,2026-12-23,2027-01-06,TALM,setup,PULLBACK: if fills 18.93-19.11 then target 20.01 before stop 18.75,full scan PULLBACK rr 3.6,low,,pending,close 22 Dec 19.51; conditional on fill
 30,2026-12-23,2027-01-06,ETRS,setup,PULLBACK: if fills 10.95-11.09 then target 11.61 before stop 10.81,daily scan PULLBACK rr 2.9,low,,pending,close 23 Dec 11.48; conditional on fill
+31,2026-12-24,2027-01-07,ISPH,setup,READY: buy ~9.45 hits target 10.17 before stop 9.25,daily scan READY rr 3.1,low,,pending,close 24 Dec 9.49
+32,2026-12-24,2027-01-07,EGAL,setup,BREAKOUT: if close >279 then target 301.7 before stop 273.6,daily scan BREAKOUT rr 3.1 (held),low,,pending,close 24 Dec 276.39; conditional on trigger
