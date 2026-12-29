@@ -8,7 +8,7 @@ description: After each EGX close, scan the user's Sharia-compliant list for set
 Goal: spot a setup a day before the move, and hand the user an order they can place tonight that only fills if the setup plays out. Never promise the move. Most setups fail; the stop keeps the failures small.
 
 ## Files
-- `egx/compliant.csv`: the user's Sharia list (3+ of 7 lists). Only scan these. Flag `not compliant in Kashef` notes (JUFO and others) every time.
+- `egx/compliant.csv`: the user's Sharia list. Rule: on 3+ of 7 lists = compliant, pass it. A Kashef "not compliant" note does NOT exclude a stock (user rule, 29 Dec 2026); do not flag it. Banks stay excluded.
 - `egx/watchlist.txt`: one symbol per line, the daily list. Rebuilt by the weekly full scan.
 - `egx/tools/scan.py`: ranks stocks into READY, BREAKOUT, PULLBACK and BOUNCE. `egx/tools/levels.py` is used by it and per stock.
 
