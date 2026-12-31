@@ -42,3 +42,9 @@ id,made_on,target_date,symbol,call_type,predicted,basis,confidence,actual,result
 41,2026-12-29,2027-02-28,MTIE,setup,RANGE: buy 6.30-6.45 reaches 7.10 before close below 6.20,"1y flat +6%, base 6.23-6.5 since Oct, insider bought ~4.1mn shares Oct",low,,pending,close 28 Dec 6.46
 42,2026-12-30,2027-01-13,MBSC,setup,READY: buy ~318 hits target 353 before stop 309.6,daily scan READY rr 4.4 after close 324.93 broke 324.7,low,,pending,close 30 Dec 324.93; limit fill needed
 43,2026-12-31,2027-01-14,CIRA,setup,BREAKOUT: close 38.73 > 38.5 trigger; buy ~38.8 hits target 41.5 before stop 37.6,"followed-stock trigger close >38.5, range 35.96-39.5",low,,pending,close 31 Dec 38.73; first close above trigger
+44,2026-12-31,2027-01-14,ALUM,setup,READY: buy 18.96-19.31  stop 18.61  target 20.8  rr 3.1; hits target before stop within 10 sessions,weekly full scan READY,low,,pending,close 31 Dec cache
+45,2026-12-31,2027-01-14,APSW,setup,READY: buy 7.41-7.441  stop 7.379  target 7.57  rr 3.1; hits target before stop within 10 sessions,weekly full scan READY,low,,pending,close 31 Dec cache
+46,2026-12-31,2027-01-14,ATLC,setup,READY: buy 4.95-5.058  stop 4.842  target 5.4  rr 2.5; hits target before stop within 10 sessions,weekly full scan READY,low,,pending,close 31 Dec cache
+47,2026-12-31,2027-01-14,VERT,setup,BREAKOUT: close > 3.75 -> buy ~3.809  stop 3.573  target 4.33  rr 2.2; hits target before stop within 10 sessions,weekly full scan BREAKOUT,low,,pending,close 31 Dec cache
+48,2026-12-31,2027-01-14,SIPC,setup,BREAKOUT: close > 4.33 -> buy ~4.378  stop 4.213  target 4.68  rr 1.8; hits target before stop within 10 sessions,weekly full scan BREAKOUT,low,,pending,close 31 Dec cache
+49,2026-12-31,2027-01-14,CPCI,setup,BREAKOUT: close > 486.9 -> buy ~491  stop 459.5  target 541.8  rr 1.6; hits target before stop within 10 sessions,weekly full scan BREAKOUT,low,,pending,close 31 Dec cache
